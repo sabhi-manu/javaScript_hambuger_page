@@ -3,7 +3,7 @@
 A simple responsive burger website.
 
 ## Live Demo
-You can view the website here (update after enabling GitHub Pages):  
+You can view the website here :  
 [Live Demo](https://github.com/sabhi-manu/javaScript_hambuger_page.git)
 
 
